@@ -1,0 +1,49 @@
+[
+  {
+    "titulo": "Misery (Adaptación de Stephen King)",
+    "año_estreno": 1990,
+    "pais_origen": "Estados Unidos",
+    "actores_principales": [
+      "Kathy Bates",
+      "James Caan"
+    ]
+  },
+  {
+    "titulo": "Volver al Futuro I",
+    "año_estreno": 1985,
+    "pais_origen": "Estados Unidos",
+    "actores_principales": [
+      "Michael J. Fox",
+      "Christopher Lloyd"
+    ]
+  },
+  {
+    "titulo": "Harry Potter y la Orden del Fénix",
+    "año_estreno": 2007,
+    "pais_origen": "Reino Unido",
+    "actores_principales": [
+      "Daniel Radcliffe",
+      "Emma Watson",
+      "Rupert Grint"
+    ]
+  },
+  {
+    "titulo": "Sinister (La de Terror)",
+    "año_estreno": 2012,
+    "pais_origen": "Estados Unidos",
+    "actores_principales": [
+      "Ethan Hawke",
+      "Juliet Rylance"
+    ]
+  },
+  {
+    "titulo": "Star Wars: Episodio V - El Imperio Contraataca",
+    "año_estreno": 1980,
+    "pais_origen": "Estados Unidos",
+    "actores_principales": [
+      "Mark Hamill",
+      "Harrison Ford",
+      "Carrie Fisher"
+    ]
+  }
+]
